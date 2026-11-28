@@ -12,8 +12,6 @@
 
 Swarr is an independently branded Android music client built on an upstream open-source codebase. This repository contains the complete Android project: application code, shared modules, playback and lyrics components, provider integrations, build configuration, and project documentation.
 
-> **Current app identity:** `com.swarr.com` · **Current source version:** `1.5` (`versionCode` 172). Debug builds use `com.swarr.com.debug`.
-
 ## Contents
 
 - [What Swarr includes](#what-swarr-includes)
