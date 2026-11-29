@@ -339,7 +339,7 @@ fun SettingsScreen(
             isHighlighted = (highlightKey == systemUpdateText),
             icon =
               painterResource(
-                if (isUpdateAvailable) R.drawable.ic_launcher_nobg else R.drawable.update,
+                if (isUpdateAvailable) R.drawable.swarr_logo_compose else R.drawable.update,
               ),
             title = { Text(systemUpdateText) },
             description =

@@ -872,7 +872,7 @@ private fun HiddenThumbnailPlaceholder(textBackgroundColor: Color, modifier: Mod
     contentAlignment = Alignment.Center,
   ) {
     Icon(
-      painter = painterResource(R.drawable.ic_launcher_nobg),
+      painter = painterResource(R.drawable.swarr_logo_compose),
       contentDescription = stringResource(R.string.hide_player_thumbnail),
       tint = textBackgroundColor.copy(alpha = 0.7f),
       modifier = Modifier.size(120.dp),
@@ -898,8 +898,8 @@ private fun ThumbnailImage(
           .build(),
       contentDescription = null,
       contentScale = if (cropArtwork) ContentScale.Crop else ContentScale.Fit,
-      error = painterResource(R.drawable.ic_launcher_nobg),
-      fallback = painterResource(R.drawable.ic_launcher_nobg),
+      error = painterResource(R.drawable.swarr_logo_compose),
+      fallback = painterResource(R.drawable.swarr_logo_compose),
       onError = {
         // Walk the same ladder the loader uses: maxresdefault -> hq720 -> hqdefault, instead of
         // dropping straight to the 480x360 variant that looks soft and squashed on a phone.

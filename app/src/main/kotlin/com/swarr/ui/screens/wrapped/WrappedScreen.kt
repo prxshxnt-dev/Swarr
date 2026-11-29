@@ -378,7 +378,7 @@ fun WrappedScreen(
               horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
               Image(
-                painter = painterResource(R.drawable.ic_launcher_nobg),
+                painter = painterResource(R.drawable.swarr_logo_compose),
                 contentDescription = "Swarr logo",
                 colorFilter = ColorFilter.tint(currentTheme.logoTint),
                 modifier = Modifier.size(24.dp),
@@ -658,7 +658,7 @@ private fun IntroSlideSpotify(
             contentAlignment = Alignment.Center,
           ) {
             Image(
-              painter = painterResource(R.drawable.ic_launcher_nobg),
+              painter = painterResource(R.drawable.swarr_logo_compose),
               contentDescription = null,
               colorFilter = ColorFilter.tint(theme.headline),
               modifier = Modifier.size(72.dp),
@@ -2155,7 +2155,7 @@ private fun InsufficientDataView(
       verticalArrangement = Arrangement.Center,
     ) {
       Image(
-        painter = painterResource(R.drawable.ic_launcher_nobg),
+        painter = painterResource(R.drawable.swarr_logo_compose),
         contentDescription = "Swarr",
         colorFilter = ColorFilter.tint(Color(0xFF00F5D4)),
         modifier = Modifier.size(64.dp),
